@@ -1,0 +1,13 @@
+{
+  "name": "school-sakasaew",
+  "version": "1.0.0",
+  "private": true,
+  "description": "まなびやさかさま",
+  "scripts": {
+    "build:css": "tailwindcss --input tailwind.input.css --output tailwind.css --minify"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "4.3.5",
+    "tailwindcss": "4.3.5"
+  }
+}

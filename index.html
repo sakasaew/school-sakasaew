@@ -62,52 +62,7 @@
   }
   </script>
 
-  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
-  <style type="text/tailwindcss">
-    @theme {
-      --color-teal:         #2d9faa;
-      --color-teal-dark:    #1d7a84;
-      --color-teal-light:   #e6f6f8;
-      --color-purple:       #be5fd6;
-      --color-purple-dark:  #9040b0;
-      --color-purple-light: #f7eafb;
-      --color-navy:         #2c2f62;
-      --color-muted:        #6b7280;
-      --font-sans:          "Poppins", "Zen Kaku Gothic New", sans-serif;
-    }
-    .reveal {
-      opacity: 0;
-      transform: translateY(28px);
-      transition: opacity 0.7s ease, transform 0.7s ease;
-    }
-    .reveal.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-    @keyframes float {
-      0%, 100% { transform: translateY(0); }
-      50%       { transform: translateY(-10px); }
-    }
-    .float { animation: float 5s ease-in-out infinite; }
-    @keyframes wiggle {
-      0%, 100% { transform: rotate(0deg); }
-      20%       { transform: rotate(-2.5deg); }
-      40%       { transform: rotate(2.5deg); }
-      60%       { transform: rotate(-2.5deg); }
-      80%       { transform: rotate(2.5deg); }
-    }
-    .cat-hero:hover, .cat-hero.tapped  { animation: wiggle 0.2s ease-in-out infinite !important; cursor: pointer; }
-    .cat-contact { cursor: pointer; }
-    .cat-contact img { transition: transform 0.3s ease; }
-    .cat-contact:hover img, .cat-contact.tapped img { transform: scale(1.07); }
-    .cat-contact:hover .nya, .cat-contact.tapped .nya { opacity: 1; transform: scale(1) translateY(0); }
-    .nya {
-      opacity: 0;
-      transform: scale(0.7) translateY(6px);
-      transition: opacity 0.2s ease, transform 0.2s ease;
-      pointer-events: none;
-    }
-  </style>
+  <link rel="stylesheet" href="tailwind.css" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -118,7 +73,7 @@
   <noscript>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap" rel="stylesheet" />
   </noscript>
-  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/dist/tabler-icons.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.58.0/dist/tabler-icons.min.css" />
 </head>
 <body class="bg-white text-gray-900 font-sans antialiased">
 
