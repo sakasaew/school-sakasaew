@@ -2,3 +2,6 @@ node_modules/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Cloudflare Pages の配信用（npm run build で生成）
+dist/
