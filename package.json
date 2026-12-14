@@ -4,6 +4,7 @@
   "private": true,
   "description": "まなびやさかさま",
   "scripts": {
+    "build": "node scripts/build-dist.mjs",
     "build:css": "tailwindcss --input tailwind.input.css --output tailwind.css --minify"
   },
   "devDependencies": {

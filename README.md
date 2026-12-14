@@ -11,3 +11,8 @@
 npm install
 npm run build:css
 ```
+
+## デプロイ
+
+- Cloudflare Pages（`main` への push で自動デプロイ）。ビルドコマンド `npm run build`、出力ディレクトリ `dist`。
+- `scripts/build-dist.mjs` が公開するファイルだけを `dist/` にコピーします。`README.md`・`package.json`・`tailwind.input.css` などはサイトに載りません。配信したくないファイルを足したときは、このスクリプトの `EXCLUDE` に追加してください。
